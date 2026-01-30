@@ -1,0 +1,22 @@
+# FastAPI Backend Dependencies
+# Generated: 2026-01-26
+
+# Core Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Database (SQLModel + async PostgreSQL)
+sqlmodel>=0.0.14
+sqlalchemy[asyncio]>=2.0.25
+asyncpg>=0.29.0
+
+# Authentication (JWT)
+pyjwt[crypto]>=2.8.0
+cryptography>=41.0.0
+
+# HTTP Client (for JWKS fetching)
+httpx>=0.26.0
+
+# Configuration
+python-dotenv>=1.0.0
+pydantic-settings>=2.1.0
